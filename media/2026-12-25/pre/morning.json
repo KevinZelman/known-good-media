@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-25",
+ "slot": "morning",
+ "quiz": {
+  "index": 12,
+  "cert": "Network+",
+  "question": "How many usable host addresses are in a /24 IPv4 subnet?",
+  "options": [
+   "255",
+   "254",
+   "256",
+   "512"
+  ],
+  "answer": "B",
+  "answer_text": "254",
+  "why": "A /24 has 256 addresses; the network address and the broadcast address can't be assigned, leaving 254."
+ },
+ "callback": false,
+ "style": "Night shift",
+ "video": "pre/2026-12-25/morning.mp4",
+ "caption": "How many usable host addresses are in a /24 IPv4 subnet?\n\nComment your letter before the reveal. Got it? Comment ACK. Missed it? Comment NACK.\n\nFree IT mentoring community, link in bio.\n\n#ITSupport #helpdesk #ITcareer #techtok",
+ "linkedin": "How many usable host addresses are in a /24 IPv4 subnet?\n\nComment your letter before the reveal. Got it? Comment ACK. Missed it? Comment NACK.\n\nFree IT mentoring community: discord.gg/N7CzrXz4hT\n\n#ITSupport #HelpDesk #ITCareers"
+}
