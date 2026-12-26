@@ -1,0 +1,23 @@
+{
+ "date": "2027-01-01",
+ "slot": "lunch",
+ "quiz": {
+  "index": 149,
+  "cert": "Azure",
+  "question": "Which Azure feature allows or blocks traffic to a VM by port and source?",
+  "options": [
+   "Blob storage",
+   "A resource lock",
+   "A network security group",
+   "Azure Monitor"
+  ],
+  "answer": "C",
+  "answer_text": "A network security group",
+  "why": "An NSG holds allow and deny rules by port, protocol and source, like a basic firewall on a subnet or NIC."
+ },
+ "callback": false,
+ "style": "Cloud",
+ "video": "pre/2027-01-01/lunch.mp4",
+ "caption": "Which Azure feature allows or blocks traffic to a VM by port and source?\n\nComment your letter before the reveal. Got it? Comment ACK. Missed it? Comment NACK.\n\nFree IT mentoring community, link in bio.\n\n#ITSupport #helpdesk #ITcareer #techtok",
+ "linkedin": "Which Azure feature allows or blocks traffic to a VM by port and source?\n\nComment your letter before the reveal. Got it? Comment ACK. Missed it? Comment NACK.\n\nFree IT mentoring community: discord.gg/N7CzrXz4hT\n\n#ITSupport #HelpDesk #ITCareers"
+}

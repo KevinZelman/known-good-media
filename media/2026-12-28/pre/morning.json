@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-28",
+ "slot": "morning",
+ "quiz": {
+  "index": 140,
+  "cert": "CCNA",
+  "question": "A Cisco switch port is 'err-disabled'. What usually caused it?",
+  "options": [
+   "A wrong VLAN name",
+   "A port security or BPDU guard violation",
+   "An expired license",
+   "A DNS failure"
+  ],
+  "answer": "B",
+  "answer_text": "A port security or BPDU guard violation",
+  "why": "Err-disabled means the switch shut the port to protect itself. Fix the cause, then shutdown / no shutdown."
+ },
+ "callback": false,
+ "style": "Night shift",
+ "video": "pre/2026-12-28/morning.mp4",
+ "caption": "A Cisco switch port is 'err-disabled'. What usually caused it?\n\nComment your letter before the reveal. Got it? Comment ACK. Missed it? Comment NACK.\n\nFree IT mentoring community, link in bio.\n\n#ITSupport #helpdesk #ITcareer #techtok",
+ "linkedin": "A Cisco switch port is 'err-disabled'. What usually caused it?\n\nComment your letter before the reveal. Got it? Comment ACK. Missed it? Comment NACK.\n\nFree IT mentoring community: discord.gg/N7CzrXz4hT\n\n#ITSupport #HelpDesk #ITCareers"
+}
